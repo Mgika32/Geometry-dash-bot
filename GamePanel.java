@@ -69,6 +69,7 @@ public class GamePanel extends JPanel implements Runnable, KeyListener {
                 worldOffset += 8;
             }
             repaint();
+            System.out.println("pute");
             try { Thread.sleep(16); } catch (Exception e) {}
         }
     }
